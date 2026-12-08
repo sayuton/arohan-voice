@@ -1,0 +1,972 @@
+[
+ {
+  "n": 1,
+  "date": "2026-11-24",
+  "topic": "Science vs Commerce vs Arts: what each really opens up",
+  "question": "আপনার সন্তান কোন stream নিয়ে ভাবছে?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "অনেকেই ভাবেন, Science না নিলে ভালো কেরিয়ার হয় না। আসলে কোন stream কোন দরজা খোলে, চলুন দেখি।",
+    "card": {
+     "title": "কোন stream কী খোলে?",
+     "body": "Science · Commerce · Arts"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "প্রথমত, ডাক্তারি। *NEET* দিতে গেলে XII-এ Physics, Chemistry, Biology আর English লাগবেই।",
+    "card": {
+     "badge": "১",
+     "title": "Science → NEET",
+     "body": "Physics, Chemistry, Biology + English"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "দ্বিতীয়ত, *CA*। ICAI কোনো নির্দিষ্ট stream চায় না, আর XII-এ পড়তে পড়তেই নাম লেখানো যায়।",
+    "card": {
+     "badge": "২",
+     "title": "CA",
+     "body": "ICAI: কোনো নির্দিষ্ট stream নয়"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "তৃতীয়ত, Law আর Design। *CLAT* আর *UCEED*, যে কোনো stream থেকেই দেওয়া যায়, board যাই হোক।",
+    "card": {
+     "badge": "৩",
+     "title": "Law · Design",
+     "body": "CLAT · UCEED: যে কোনো stream"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তবে একটা সত্যি কথা। এই সব পরীক্ষাতেই আসন কম, প্রতিযোগিতা অনেক। তাই stream বাছুন আগ্রহ দেখে, ভয় থেকে নয়।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "আসন কম, প্রতিযোগিতা বেশি"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "Class X-এর কোনো বাবা-মাকে ভিডিওটা পাঠিয়ে দিন।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "Science, Commerce, Arts: কোনটা কোন দরজা খোলে? NEET-এর জন্য Biology লাগে, কিন্তু CA, Law (CLAT) আর Design (UCEED)-এর রাস্তা যে কোনো stream থেকে খোলা।\n\nসূত্র: NTA (NEET-UG 2026), ICAI, CLAT 2027, UCEED 2027-এর অফিসিয়াল পেজ।\n\nআপনার সন্তান কোন stream নিয়ে ভাবছে?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #StreamSelection #Madhyamik2027 #ClassX"
+ },
+ {
+  "n": 2,
+  "date": "2026-11-25",
+  "topic": "Actuarial science",
+  "question": "Actuary নামটা আগে শুনেছিলেন?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "অঙ্কে মাথা ভালো, কিন্তু Engineering-এ মন নেই? তাহলে *Actuary* কথাটা একবার শুনে রাখুন।",
+    "card": {
+     "title": "Actuary কে?",
+     "body": "অঙ্ক দিয়ে ঝুঁকি মাপেন যিনি"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "Actuary-রা অঙ্ক আর Statistics দিয়ে ঝুঁকির হিসেব করেন, যেমন insurance বা pension-এ।",
+    "card": {
+     "badge": "১",
+     "title": "কাজটা কী",
+     "body": "Insurance, pension-এ ঝুঁকির হিসেব"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "শুরুটা হয় *ACET* দিয়ে। পরীক্ষাটা নেয় Institute of Actuaries of India, আর XII-এর পরীক্ষা দিয়েই বসা যায়।",
+    "card": {
+     "badge": "২",
+     "title": "ACET",
+     "body": "Institute of Actuaries of India"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "কোনো নির্দিষ্ট stream-এর শর্ত নেই। তবে অঙ্কটা ভালোবাসতেই হবে। Board যাই হোক।",
+    "card": {
+     "badge": "৩",
+     "title": "কাদের জন্য",
+     "body": "অঙ্ক ভালোবাসলে, যে কোনো stream"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তবে সত্যি বলি, রাস্তাটা লম্বা। ACET-এর পর একের পর এক পেশাদার পরীক্ষা, বেশ কয়েক বছর ধরে চলে।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "ACET-এর পরে অনেক পরীক্ষা, কয়েক বছর"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "ভিডিওটা সেভ করে রাখুন, পরে কাজে লাগবে।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "অঙ্ক ভালোবাসে, কিন্তু Engineering নয়? Actuary-রা অঙ্ক আর Statistics দিয়ে ঝুঁকির হিসেব করেন। প্রথম ধাপ ACET, নেয় Institute of Actuaries of India।\n\nসূত্র: Institute of Actuaries of India (actuariesindia.org)।\n\nActuary নামটা আগে শুনেছিলেন?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #Actuary #MathsCareer #HiddenCareer"
+ },
+ {
+  "n": 3,
+  "date": "2026-11-26",
+  "topic": "Myth: only doctor or engineer is a real career",
+  "question": "ছোটবেলায় আপনাকে কোন কেরিয়ারের কথা বলা হত?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "শুধু ডাক্তার আর ইঞ্জিনিয়ারই কি আসল কেরিয়ার? একটু ভেবে দেখুন।",
+    "card": {
+     "title": "শুধু ডাক্তার-ইঞ্জিনিয়ার?",
+     "body": "আইনে স্বীকৃত আরও পেশা আছে"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "প্রথমত, *CA*। Chartered Accountant-দের পুরো পেশাটা চলে ICAI-এর অধীনে।",
+    "card": {
+     "badge": "১",
+     "title": "CA",
+     "body": "ICAI-এর অধীনে পেশা"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "দ্বিতীয়ত, আইনজীবী। *Advocates Act 1961* অনুযায়ী তাঁদের নাম নথিভুক্ত হয়।",
+    "card": {
+     "badge": "২",
+     "title": "Law",
+     "body": "Advocates Act 1961"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "তৃতীয়ত, *Architect*। Architects Act 1972 অনুযায়ী registration লাগে।",
+    "card": {
+     "badge": "৩",
+     "title": "Architecture",
+     "body": "Architects Act 1972"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তবে কোনোটাই সহজ রাস্তা নয়। লম্বা training, কড়া পরীক্ষা। আসল প্রশ্ন হল, আপনার সন্তানের আগ্রহ কোথায়।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "লম্বা training, কড়া পরীক্ষা"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "Class X-এর কোনো বাবা-মাকে ভিডিওটা পাঠিয়ে দিন।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "ডাক্তার-ইঞ্জিনিয়ার ছাড়াও আইনে স্বীকৃত অনেক পেশা আছে: CA, আইনজীবী, Architect। প্রতিটাই কঠিন, প্রতিটাই সম্মানের।\n\nসূত্র: ICAI, Advocates Act 1961, Architects Act 1972 (indiacode.nic.in)।\n\nছোটবেলায় আপনাকে কোন কেরিয়ারের কথা বলা হত?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #MythBusting #CareerOptions #Parents"
+ },
+ {
+  "n": 4,
+  "date": "2026-11-27",
+  "topic": "Statistics and data science",
+  "question": "আপনার সন্তান কি অঙ্ক ভালোবাসে?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "সবাই Data Science বলছে। কিন্তু এর ভিতটা কোন বিষয়, জানেন? *Statistics*।",
+    "card": {
+     "title": "Data Science-এর ভিত",
+     "body": "Statistics"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "কলকাতার ISI-তে *B.Stat* তিন বছরের কোর্স। XII-এ Maths আর English থাকতেই হবে।",
+    "card": {
+     "badge": "১",
+     "title": "ISI B.Stat",
+     "body": "৩ বছর · Maths + English"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "Presidency-তে *B.Sc Statistics* চার বছরের। ভর্তির পরীক্ষায় থাকে পঞ্চাশটা অঙ্কের MCQ।",
+    "card": {
+     "badge": "২",
+     "title": "Presidency",
+     "body": "৪ বছর · ৫০টা Maths MCQ"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "কাদের জন্য? যারা অঙ্ক আর data নিয়ে ভাবতে ভালোবাসে। Board যাই হোক।",
+    "card": {
+     "badge": "৩",
+     "title": "কাদের জন্য",
+     "body": "অঙ্ক আর data ভালোবাসলে"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তবে আসন কম। Presidency-তে ২০২৬-এ মাত্র ৩১টা। প্রতিযোগিতা কিন্তু বেশ কড়া।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "আসন কম, প্রতিযোগিতা কড়া"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "ভিডিওটা সেভ করে রাখুন, পরে কাজে লাগবে।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "Data Science-এর ভিত Statistics। ISI কলকাতার B.Stat (৩ বছর) আর Presidency-র B.Sc Statistics (৪ বছর), দুটোর জন্যই অঙ্ক জরুরি।\n\nসূত্র: ISI Admission Notice 2026-27, Presidency University UG Brochure 2026।\n\nআপনার সন্তান কি অঙ্ক ভালোবাসে?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #Statistics #DataScience #ISI"
+ },
+ {
+  "n": 5,
+  "date": "2026-11-28",
+  "topic": "Parent corner: how to ask your child what they really want",
+  "question": "আপনি সন্তানকে শেষ কোন প্রশ্নটা করেছিলেন?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "আপনার সন্তান আসলে কী পড়তে চায়, সত্যিই জানেন?",
+    "card": {
+     "title": "সন্তান কী চায়?",
+     "body": "প্রশ্নটা একটু বদলে দেখুন"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "প্রথমত, প্রশ্নটা বদলান। 'কী হতে চাও' না জিজ্ঞেস করে বলুন, 'কোন কাজ করতে গিয়ে সময়ের খেয়াল থাকে না?'",
+    "card": {
+     "badge": "১",
+     "title": "প্রশ্ন বদলান",
+     "body": "'কোন কাজে সময় ভুলে যাও?'"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "দ্বিতীয়ত, আগে পুরোটা শুনুন। পরামর্শ দেবেন পরে, ওর কথা শেষ হওয়ার পর।",
+    "card": {
+     "badge": "২",
+     "title": "আগে শুনুন",
+     "body": "পরামর্শ পরে"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "তৃতীয়ত, Class IX থেকেই সপ্তাহে একটা ছোট্ট প্রশ্ন। খাওয়ার টেবিলে, কোনো চাপ ছাড়া।",
+    "card": {
+     "badge": "৩",
+     "title": "সপ্তাহে একটা প্রশ্ন",
+     "body": "Class IX থেকে, চাপ ছাড়া"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তবে উত্তরটা একদিনে আসবে না। ধৈর্য লাগবে। আর মাঝে মাঝে উত্তর বদলালেও, সেটা একদম স্বাভাবিক।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "উত্তর আসতে সময় লাগে"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "ভিডিওটা সেভ করে রাখুন, পরে কাজে লাগবে।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "সন্তান কী পড়তে চায়, জানতে হলে প্রশ্নটা একটু বদলাতে হয়। আজকের তিনটে ছোট অভ্যেস, Class IX থেকেই শুরু করা যায়।\n\nএটি AROHAN-এর পরামর্শ, কোনো গবেষণার ফল নয়।\n\nআপনি সন্তানকে শেষ কোন প্রশ্নটা করেছিলেন?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #ParentCorner #Parenting #ClassIX"
+ },
+ {
+  "n": 6,
+  "date": "2026-11-29",
+  "topic": "Fisheries science (B.F.Sc)",
+  "question": "এই ডিগ্রির কথা আগে শুনেছিলেন?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "মাছ নিয়েও চার বছরের একটা ডিগ্রি হয়, জানতেন?",
+    "card": {
+     "title": "মাছ নিয়ে ডিগ্রি?",
+     "body": "B.F.Sc, চার বছর"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "কোর্সটার নাম *B.F.Sc*, মানে Fisheries Science। চার বছরের ডিগ্রি।",
+    "card": {
+     "badge": "১",
+     "title": "B.F.Sc",
+     "body": "৪ বছরের ডিগ্রি"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "পশ্চিমবঙ্গে পড়ায় *WBUAFS*, কলকাতার চকগড়িয়া ক্যাম্পাসে।",
+    "card": {
+     "badge": "২",
+     "title": "WBUAFS",
+     "body": "চকগড়িয়া, কলকাতা"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "রাজ্যের আসনে ভর্তি হয় HS-এর নম্বরে। আর কিছু আসন সারা দেশের জন্য, ICAR-এর CUET দিয়ে।",
+    "card": {
+     "badge": "৩",
+     "title": "ভর্তি",
+     "body": "HS নম্বর · ICAR কোটা: CUET"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তবে আসন খুব কম, গত বছর মোট ৫৪টা। আর কাজের অনেকটাই মাঠে, জলের ধারে।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "আসন কম · মাঠের কাজ"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "নিজের সন্তানের জন্য আলাদা করে কথা বলতে চাইলে, bio-তে AROHAN-এর ফর্মটা ভরে দিন।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "মাছ নিয়ে চার বছরের ডিগ্রি: B.F.Sc। পশ্চিমবঙ্গে WBUAFS, চকগড়িয়া ক্যাম্পাস। রাজ্যের আসনে ভর্তি HS-এর নম্বরে।\n\nসূত্র: WBUAFS B.F.Sc Admission Notice 2025-26, ICAR CUET (ICAR-UG) 2026 Bulletin।\n\nএই ডিগ্রির কথা আগে শুনেছিলেন?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #Fisheries #HiddenCareer #WBUAFS"
+ },
+ {
+  "n": 7,
+  "date": "2026-11-30",
+  "topic": "Agriculture science (B.Sc Ag)",
+  "question": "Biology ভালো লাগে, কিন্তু ডাক্তারি নয়?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "Biology ভালো লাগে, কিন্তু NEET ছাড়া আর কী? *B.Sc Agriculture* একবার ভেবে দেখুন।",
+    "card": {
+     "title": "NEET ছাড়াও",
+     "body": "B.Sc Agriculture"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "বিধানচন্দ্র কৃষি বিশ্ববিদ্যালয়ে, মানে *BCKV*-তে, কোর্সটা চার বছরের, আট semester।",
+    "card": {
+     "badge": "১",
+     "title": "BCKV",
+     "body": "৪ বছর · ৮ semester"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "HS-এ লাগবে English, Physics, Chemistry আর Biology।",
+    "card": {
+     "badge": "২",
+     "title": "বিষয়",
+     "body": "English, Physics, Chemistry, Biology"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "রাজ্যের আসনে ভর্তি হয় HS-এর নম্বরে, আর কিছু আসনে ICAR-এর CUET দিয়ে।",
+    "card": {
+     "badge": "৩",
+     "title": "ভর্তি",
+     "body": "HS নম্বর · ICAR কোটা: CUET"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তবে নম্বরের শর্তটা উঁচু, General-এ ৬৫ শতাংশ। আর কাজে রোদে-বৃষ্টিতে মাঠে যেতে হয়।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "General: ৬৫% · মাঠের কাজ"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "Class X-এর কোনো বাবা-মাকে ভিডিওটা পাঠিয়ে দিন।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "NEET ছাড়াও Biology নিয়ে চার বছরের ডিগ্রি: B.Sc Agriculture। BCKV-তে রাজ্যের আসনে ভর্তি HS-এর নম্বরে।\n\nসূত্র: BCKV UG Notification 2026-27, ICAR CUET (ICAR-UG) 2026 Bulletin।\n\nBiology ভালো লাগে, কিন্তু ডাক্তারি নয়? কমেন্টে লিখুন।\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #Agriculture #BCKV #Biology"
+ },
+ {
+  "n": 8,
+  "date": "2026-12-01",
+  "topic": "The WBCHSE semester system in Class XI–XII",
+  "question": "আপনার সন্তান কোন semester-এ আছে?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "HS-এর theory-র প্রায় অর্ধেক নম্বর আসে একটা MCQ পরীক্ষা থেকে। জানতেন?",
+    "card": {
+     "title": "HS-এর অর্ধেক নম্বর",
+     "body": "একটা MCQ পরীক্ষা থেকে"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "Class XI আর XII মিলিয়ে এখন চারটে semester।",
+    "card": {
+     "badge": "১",
+     "title": "৪টে semester",
+     "body": "XI–XII মিলিয়ে"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "Semester এক আর তিন MCQ, OMR sheet-এ। দুই আর চার, লিখিত পরীক্ষা।",
+    "card": {
+     "badge": "২",
+     "title": "ধরন",
+     "body": "Sem 1, 3: MCQ · Sem 2, 4: লিখিত"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "HS-এর result তৈরি হয় Semester তিন, চার আর practical মিলিয়ে।",
+    "card": {
+     "badge": "৩",
+     "title": "Result",
+     "body": "Sem 3 + Sem 4 + practical"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তাই সাবধান। MCQ মানে পুরো syllabus খুঁটিয়ে পড়া, আর OMR-এ একটা ছোট ভুলেও নম্বর কাটা যায়।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "পুরো syllabus · OMR-এ সাবধান"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "ভিডিওটা সেভ করে রাখুন, পরে কাজে লাগবে।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "WBCHSE-র semester system এক নজরে: XI–XII মিলিয়ে ৪টে semester, Sem 1 আর 3 MCQ, HS result হয় Sem 3 + Sem 4 + practical মিলিয়ে।\n\nসূত্র: WBCHSE Notification L/PR/176/2024, WBCHSE FAQ।\n\nআপনার সন্তান কোন semester-এ আছে?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #WBCHSE #HSExam #Semester"
+ },
+ {
+  "n": 9,
+  "date": "2026-12-02",
+  "topic": "Veterinary science",
+  "question": "আপনার বাড়িতে কে পশুপাখি ভালোবাসে?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "আপনার সন্তান Biology ভালোবাসে, আবার পশুপাখিও? তাহলে এটা শুনুন।",
+    "card": {
+     "title": "পশু-ডাক্তার",
+     "body": "B.V.Sc & A.H."
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "কোর্সটা *B.V.Sc & A.H.*। সাড়ে পাঁচ বছর, এক বছরের internship সহ।",
+    "card": {
+     "badge": "১",
+     "title": "B.V.Sc & A.H.",
+     "body": "৫½ বছর, internship সহ"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "XII-এ লাগবে Physics, Chemistry, Biology আর English, General-এ ৫০ শতাংশ।",
+    "card": {
+     "badge": "২",
+     "title": "যোগ্যতা",
+     "body": "PCB + English · ৫০%"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "ভর্তি হয় *NEET*-এর rank-এ। রাজ্যের আসনে WBUAFS, আর তার জন্য West Bengal domicile লাগে। Board যাই হোক।",
+    "card": {
+     "badge": "৩",
+     "title": "ভর্তি",
+     "body": "NEET rank · WBUAFS"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তবে পড়াটা লম্বা, সাড়ে পাঁচ বছর। আর NEET-এর প্রতিযোগিতা কতটা কঠিন, সেটা তো জানেনই।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "৫½ বছর · NEET-এর প্রতিযোগিতা"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "Class X-এর কোনো বাবা-মাকে ভিডিওটা পাঠিয়ে দিন।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "পশু-ডাক্তার হতে চাইলে: B.V.Sc & A.H., সাড়ে পাঁচ বছর। ভর্তি NEET-এর rank-এ, রাজ্যের আসনে WBUAFS।\n\nসূত্র: VCI Information Bulletin 2026-27, WBUAFS UG Prospectus 2026-27।\n\nআপনার বাড়িতে কে পশুপাখি ভালোবাসে?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #Veterinary #NEET #HiddenCareer"
+ },
+ {
+  "n": 10,
+  "date": "2026-12-03",
+  "topic": "Myth: Arts is for weak students",
+  "question": "Arts নিয়ে আপনি কী শুনেছেন?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "Arts নাকি দুর্বল ছাত্রছাত্রীদের জন্য? তিনটে তথ্য শুনুন, তারপর ঠিক করুন।",
+    "card": {
+     "title": "Arts মানে দুর্বল?",
+     "body": "তিনটে তথ্য"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "এক, *CLAT* যে কোনো stream থেকে দেওয়া যায়। National Law University-র পাঁচ বছরের BA LLB।",
+    "card": {
+     "badge": "১",
+     "title": "CLAT",
+     "body": "যে কোনো stream · BA LLB"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "দুই, IIT-র Design-এর পরীক্ষা *UCEED*, Arts থেকেও দেওয়া যায়।",
+    "card": {
+     "badge": "২",
+     "title": "UCEED",
+     "body": "Arts থেকেও"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "তিন, *UPSC* Civil Services-এ লাগে যে কোনো বিষয়ে graduation।",
+    "card": {
+     "badge": "৩",
+     "title": "UPSC CSE",
+     "body": "যে কোনো বিষয়ে graduation"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তবে এই সব পরীক্ষায় আসন কম, প্রতিযোগিতা খুব কঠিন। Stream নয়, আসল কথা হল প্রস্তুতি।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "আসন কম · প্রস্তুতিই আসল"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "Class X-এর কোনো বাবা-মাকে ভিডিওটা পাঠিয়ে দিন।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "Arts মানে দুর্বল? CLAT, UCEED আর UPSC, তিনটেই Arts থেকে খোলা। আসল কথা প্রস্তুতি।\n\nসূত্র: CLAT 2027, UCEED 2027, UPSC CSE 2026 Notice।\n\nArts নিয়ে আপনি কী শুনেছেন?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #Arts #MythBusting #CLAT"
+ },
+ {
+  "n": 11,
+  "date": "2026-12-04",
+  "topic": "Dairy technology (B.Tech)",
+  "question": "এই B.Tech-এর কথা জানতেন?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "রসগোল্লা, মিষ্টি দই, আইসক্রিম। এগুলোর পেছনেও একটা *B.Tech* আছে, জানেন?",
+    "card": {
+     "title": "দই-রসগোল্লার B.Tech",
+     "body": "Dairy Technology"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "কোর্সটা *B.Tech Dairy Technology*, চার বছরের। পড়ায় WBUAFS, নদিয়ার মোহনপুরে।",
+    "card": {
+     "badge": "১",
+     "title": "B.Tech (DT)",
+     "body": "৪ বছর · মোহনপুর, নদিয়া"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "HS-এ লাগবে Physics, Chemistry, Maths আর English। চারটে মিলিয়ে ৫০ শতাংশ।",
+    "card": {
+     "badge": "২",
+     "title": "যোগ্যতা",
+     "body": "PCM + English · ৫০%"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "ভর্তি হয় *WBJEE* দিয়ে, আর West Bengal domicile লাগে। Board যাই হোক।",
+    "card": {
+     "badge": "৩",
+     "title": "ভর্তি",
+     "body": "WBJEE · WB domicile"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তবে আসন খুব কম, ২০২৬-২৭-এ মাত্র ৫০টা। আর ক্যাম্পাসটা কলকাতার বাইরে।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "৫০টা আসন · campus মোহনপুরে"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "ভিডিওটা সেভ করে রাখুন, পরে কাজে লাগবে।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "দই-রসগোল্লার পেছনেও B.Tech: Dairy Technology, WBUAFS মোহনপুর। ভর্তি WBJEE দিয়ে।\n\nসূত্র: WBUAFS UG Prospectus 2026-27, WBJEEB।\n\nএই B.Tech-এর কথা জানতেন?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #DairyTechnology #WBJEE #HiddenCareer"
+ },
+ {
+  "n": 12,
+  "date": "2026-12-05",
+  "topic": "Parent corner: comparing your child with a cousin",
+  "question": "ছোটবেলায় আপনাকে কার সঙ্গে তুলনা করা হত?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "'দেখ, মাসতুতো দিদি কত নম্বর পেয়েছে!' ভালোবেসেই বলি, তাই না?",
+    "card": {
+     "title": "‘দেখ, দিদি কত পেয়েছে!’",
+     "body": "ভালোবেসেই বলি, তাই না?"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "চিনে ২৬০ জন কিশোরকে নিয়ে একটা গবেষণায় দেখা গেছে, ভাইবোনের সঙ্গে বাবা-মায়ের তুলনা ছ'মাস পরে বেশি মানসিক সমস্যার সঙ্গে জড়িয়ে ছিল।",
+    "card": {
+     "badge": "১",
+     "title": "গবেষণা",
+     "body": "২৬০ জন কিশোর · ৬ মাস"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "তাহলে কী করবেন? তুলনা করুন ওর নিজের আগের result-এর সঙ্গে।",
+    "card": {
+     "badge": "২",
+     "title": "নিজের সঙ্গে তুলনা",
+     "body": "আগের result-এর সঙ্গে"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "জিজ্ঞেস করুন, 'কোনটা কঠিন লাগছে?' আর মুখ ফসকে বলে ফেললে, পরে মিটিয়ে নিন।",
+    "card": {
+     "badge": "৩",
+     "title": "প্রশ্ন করুন",
+     "body": "'কোনটা কঠিন লাগছে?'"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তবে এটা একটা দেশের একটা গবেষণা। আর পুরনো অভ্যেস ছাড়তে একটু সময় লাগে, সেটাও স্বাভাবিক।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "একটা গবেষণা · অভ্যেস বদলাতে সময় লাগে"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "Class X-এর কোনো বাবা-মাকে ভিডিওটা পাঠিয়ে দিন।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "তুলনাটা ভালোবেসেই করি, কিন্তু তার প্রভাব কী? তুলনা করুন সন্তানের নিজের আগের result-এর সঙ্গে।\n\nসূত্র: Development and Psychopathology 33(3), 2021 (cambridge.org)। পরামর্শগুলো AROHAN-এর।\n\nছোটবেলায় আপনাকে কার সঙ্গে তুলনা করা হত?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #ParentCorner #Parenting #MentalHealth"
+ },
+ {
+  "n": 13,
+  "date": "2026-12-06",
+  "topic": "Forensic science",
+  "question": "Forensic নিয়ে আপনার সন্তানের আগ্রহ আছে?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "DNA, আঙুলের ছাপ, এসব পরীক্ষা করে কারা, জানেন?",
+    "card": {
+     "title": "DNA, আঙুলের ছাপ",
+     "body": "Forensic Science"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "*NFSU*-তে Forensic Science-এর পাঁচ বছরের B.Sc–M.Sc কোর্স আছে। ভর্তি হয় CUET-UG দিয়ে।",
+    "card": {
+     "badge": "১",
+     "title": "NFSU",
+     "body": "৫ বছর · CUET-UG"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "XII-এ Science চাই, Physics, Chemistry আর Biology বা Maths, ৫৫ শতাংশ নম্বর।",
+    "card": {
+     "badge": "২",
+     "title": "যোগ্যতা",
+     "body": "PC + Bio/Maths · ৫৫%"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "পশ্চিমবঙ্গে আছে *MAKAUT*-এর B.Sc Forensic Science, নদিয়ার হরিণঘাটায়। Board যাই হোক।",
+    "card": {
+     "badge": "৩",
+     "title": "পশ্চিমবঙ্গে",
+     "body": "MAKAUT · হরিণঘাটা"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তবে NFSU-র ক্যাম্পাস রাজ্যের বাইরে, খরচও বেশি। শুধু tuition-ই প্রতি semester-এ ৬৫ হাজার টাকা।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "রাজ্যের বাইরে · ₹৬৫,০০০/semester"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "নিজের সন্তানের জন্য আলাদা করে কথা বলতে চাইলে, bio-তে AROHAN-এর ফর্মটা ভরে দিন।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "Forensic Science: NFSU-র ৫ বছরের B.Sc–M.Sc (CUET-UG), আর রাজ্যে MAKAUT-এর B.Sc, হরিণঘাটায়।\n\nসূত্র: NFSU Admission FAQ 2026-27, MAKAUT Dept of Forensic Science।\n\nForensic নিয়ে আপনার সন্তানের আগ্রহ আছে?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #ForensicScience #HiddenCareer #CUET"
+ },
+ {
+  "n": 14,
+  "date": "2026-12-07",
+  "topic": "Audiology and speech therapy (BASLP)",
+  "question": "এই পেশার কথা আগে জানতেন?",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "কথা বলতে বা শুনতে সমস্যা হলে, কারা সাহায্য করেন জানেন?",
+    "card": {
+     "title": "কথা আর শোনার ডাক্তার",
+     "body": "BASLP"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "কোর্সটার নাম *BASLP*। চার বছর, তিন বছর পড়া আর এক বছর internship।",
+    "card": {
+     "badge": "১",
+     "title": "BASLP",
+     "body": "৩ + ১ বছর"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "XII-এ লাগবে Physics, Chemistry, English, সঙ্গে Biology বা Maths বা Computer Science। ৫০ শতাংশ নম্বর।",
+    "card": {
+     "badge": "২",
+     "title": "যোগ্যতা",
+     "body": "PC + English + Bio/Maths/CS"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "কলকাতায় পড়ায় বন হুগলির *AYJNISHD*। আর practice করতে RCI-এর registration লাগে।",
+    "card": {
+     "badge": "৩",
+     "title": "কলকাতায়",
+     "body": "AYJNISHD · RCI registration"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "তবে আসন খুব কম, কলকাতায় ২০২৬-২৭-এ ৩৪টা। আর পড়াটা চার বছরের।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "৩৪টা আসন · ৪ বছর"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "sub": "Class X-এর কোনো বাবা-মাকে ভিডিওটা পাঠিয়ে দিন।",
+    "kind": "cta"
+   }
+  ],
+  "caption": "Audiology আর Speech Therapy: BASLP, চার বছর। কলকাতায় AYJNISHD, বন হুগলি। Practice করতে RCI registration লাগে।\n\nসূত্র: AYJNISHD BASLP Admission Notice ও Prospectus 2026-27, RCI Act 1992।\n\nএই পেশার কথা আগে জানতেন?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #SpeechTherapy #Audiology #HiddenCareer"
+ },
+ {
+  "n": 15,
+  "date": "2026-12-08",
+  "topic": "Subject combinations: what dropping Maths in Class XI closes",
+  "beats": [
+   {
+    "kind": "hook",
+    "sub": "আপনার সন্তান কি Class XI-এ *Maths* ছেড়ে দেওয়ার কথা ভাবছে? তাহলে আগে এটা শুনে নিন।",
+    "card": {
+     "title": "Maths ছাড়লে কী বন্ধ হয়?",
+     "body": "আর কী খোলা থাকে?"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "প্রথমত, *B.Tech*। JEE Main দিতে গেলে Physics আর Maths, দুটোই *বাধ্যতামূলক*।",
+    "card": {
+     "badge": "১",
+     "title": "B.Tech",
+     "body": "JEE Main: Physics + Maths বাধ্যতামূলক"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "দ্বিতীয়ত, *B.Arch*। JEE Main-এর Paper 2A-তে Physics, Chemistry আর Maths, তিনটেই চাই।",
+    "card": {
+     "badge": "২",
+     "title": "B.Arch",
+     "body": "Paper 2A: Physics, Chemistry, Maths"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "তৃতীয়ত, কলকাতার ISI-তে *B.Stat* পড়তে চাইলে XII-এ Maths আর English থাকতেই হবে।",
+    "card": {
+     "badge": "৩",
+     "title": "ISI B.Stat",
+     "body": "XII-এ Maths + English"
+    }
+   },
+   {
+    "kind": "point",
+    "sub": "তবে চিন্তা করবেন না। Law-এর *CLAT* আর Design-এর *UCEED*, যে কোনো stream থেকেই দেওয়া যায়। Board যাই হোক, WBCHSE, CBSE বা ISC।",
+    "card": {
+     "badge": "✓",
+     "title": "খোলা থাকে",
+     "body": "CLAT (Law) · UCEED (Design): যে কোনো stream"
+    }
+   },
+   {
+    "kind": "tradeoff",
+    "sub": "আর একটা সত্যি কথা বলি। শুধু 'যদি কাজে লাগে' ভেবে Maths নেওয়াটা কিন্তু ঠিক নয়। XI-এর Maths বেশ খাটুনির।",
+    "card": {
+     "title": "একটা সত্যি কথা",
+     "body": "আগ্রহ না থাকলে শুধু 'যদি লাগে' ভেবে নয়"
+    }
+   },
+   {
+    "kind": "close",
+    "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+    "card": {
+     "title": "AROHAN",
+     "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+    }
+   },
+   {
+    "kind": "cta",
+    "sub": "Class X-এর কোনো বাবা-মাকে ভিডিওটা পাঠিয়ে দিন।"
+   }
+  ],
+  "question": "আপনার সন্তান কি Class XI-এ Maths রাখবে?",
+  "caption": "Class XI-এ Maths ছাড়লে JEE Main দিয়ে B.Tech বা B.Arch আর ISI-এর B.Stat-এর রাস্তা বন্ধ হয়। কিন্তু CLAT (Law) আর UCEED (Design) যে কোনো stream থেকে দেওয়া যায়।\n\nসূত্র: NTA, ISI Admission Notice 2026-27, CLAT 2027, UCEED 2027-এর অফিসিয়াল পেজ।\n\nআপনার সন্তান কি Class XI-এ Maths রাখবে?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #ClassXI #StreamSelection #WBCHSE",
+  "audio": "audio/ep15-gem2-achird/full.wav"
+ }
+]
