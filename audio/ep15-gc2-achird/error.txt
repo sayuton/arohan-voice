@@ -1,0 +1,25 @@
+Gemini via Cloud TTS failed:
+gemini-2.5-pro-tts/bn-IN: 400 {
+  "error": {
+    "code": 400,
+    "message": "Requested language code 'bn-IN' is not supported for Gemini voices.",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+
+gemini-2.5-pro-tts/bn-BD: 403 {
+  "error": {
+    "code": 403,
+    "message": "Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/689670259830/locations/global/publishers/google/model
+gemini-2.5-flash-tts/bn-IN: 400 {
+  "error": {
+    "code": 400,
+    "message": "Requested language code 'bn-IN' is not supported for Gemini voices.",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+
+gemini-2.5-flash-tts/bn-BD: 403 {
+  "error": {
+    "code": 403,
+    "message": "Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/689670259830/locations/global/publishers/google/model
