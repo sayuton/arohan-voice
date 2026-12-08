@@ -129,7 +129,7 @@ def build(ep_path, out_path, preview=None):
         nz = np.where(np.abs(x) > 0.01)[0]
         if len(nz) and not natural: x = x[max(0, nz[0] - 200): nz[-1] + 2000]
         d = len(x) / SR
-        sub = b.get("sub", b["say"]); chunks = chunk_text(sub, b.get("chunk", 5))
+        sub = b["sub"] if "sub" in b else b["say"]; chunks = chunk_text(sub, b.get("chunk", 5))
         L = sum(len(c) for c in chunks); cs = t; cl = []
         for c in chunks:
             cd = d * len(c) / L; cl.append({"s": round(cs, 3), "e": round(cs + cd + (0.25 if c is chunks[-1] else 0), 3), "text": c}); cs += cd
