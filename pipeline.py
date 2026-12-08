@@ -62,7 +62,11 @@ def git(*a):
 
 
 def commit(paths, msg):
-    git("add", *paths); git("commit", "-m", msg); git("pull", "--rebase", "-X", "theirs"); git("push")
+    git("add", *paths); git("commit", "-m", msg)
+    for _ in range(8):
+        git("pull", "--rebase", "-X", "theirs")
+        if subprocess.run(["git", "push"], cwd=ROOT).returncode == 0: return
+        import time, random; time.sleep(5 + random.random() * 10)
 
 
 def episodes():
@@ -71,6 +75,10 @@ def episodes():
         for e in (d if isinstance(d, list) else [d]):
             yield e
 
+
+if "--plan" in sys.argv:  # print the episode numbers that still need a video, for the job matrix
+    todo = [e["n"] for e in episodes() if not os.path.exists(os.path.join(ROOT, f"videos/ep{e['n']:02d}.mp4"))]
+    print(json.dumps(sorted(set(todo)) or [0])); sys.exit(0)
 
 only = os.environ.get("ONLY")
 for e in sorted(episodes(), key=lambda x: x["n"]):
