@@ -1,0 +1,41 @@
+Gemini via Cloud TTS failed:
+gemini-3.8-flash-tts/bn-IN: 400 {
+  "error": {
+    "code": 400,
+    "message": "Requested language code 'bn-IN' is not supported for Gemini voices.",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+
+gemini-3.8-flash-tts/bn-BD: 400 {
+  "error": {
+    "code": 400,
+    "message": "The model 'gemini-3.8-flash-tts' is not supported.",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+
+gemini-2.5-pro-tts/bn-IN: 400 {
+  "error": {
+    "code": 400,
+    "message": "Requested language code 'bn-IN' is not supported for Gemini voices.",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+
+gemini-2.5-pro-tts/bn-BD: 403 {
+  "error": {
+    "code": 403,
+    "message": "Agent Platform API has not been used in project 689670259830 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/
+gemini-2.5-flash-tts/bn-IN: 400 {
+  "error": {
+    "code": 400,
+    "message": "Requested language code 'bn-IN' is not supported for Gemini voices.",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+
+gemini-2.5-flash-tts/bn-BD: 403 {
+  "error": {
+    "code": 403,
+    "message": "Agent Platform API has not been used in project 689670259830 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/
