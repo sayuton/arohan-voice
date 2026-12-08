@@ -117,4 +117,8 @@ for f in sorted(glob.glob("jobs/*.json")):
     os.makedirs(out, exist_ok=True)
     spec = json.load(open(f, encoding="utf-8"))
     print("voicing", job, spec.get("provider"))
-    {"gemini": gemini, "gemini-cloud": gemini_cloud, "google": google, "edge": edge}[spec.get("provider", "google")](spec, out)
+    try:
+        {"gemini": gemini, "gemini-cloud": gemini_cloud, "google": google, "edge": edge}[spec.get("provider", "google")](spec, out)
+    except SystemExit as e:
+        print("FAILED", job, e)
+        open(f"{out}/error.txt", "w").write(str(e))
