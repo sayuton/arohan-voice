@@ -347,7 +347,7 @@ function drawOverlay(t) {
     const k = back(clamp((t - cur.s) / 0.22, 0, 1));
     ctx.save(); ctx.font = `800 64px ${FONT}`; ctx.textBaseline = 'middle';
     // layout words into lines
-    const maxW = W - 180, sp = ctx.measureText(' ').width; const lines = [[]]; let lw = 0;
+    const maxW = W - 180, sp = Math.max(ctx.measureText(' ').width, 22); const lines = [[]]; let lw = 0;
     cur.words.forEach(o => { const ww = ctx.measureText(o.w).width; if (lw + ww > maxW && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push({ ...o, ww }); lw += ww + sp; });
     const lh = 88, bh = lines.length * lh + 44, by = 1520 - bh / 2;
     ctx.translate(W / 2, by + bh / 2); ctx.scale(0.85 + 0.15 * k, 0.85 + 0.15 * k); ctx.translate(-W / 2, -(by + bh / 2));
