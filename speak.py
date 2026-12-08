@@ -73,6 +73,24 @@ def gemini(spec, out):
     sys.exit("Gemini TTS failed:\n" + "\n".join(errs))
 
 
+def gemini_cloud(spec, out):
+    """Gemini voices through Cloud Text-to-Speech (uses GOOGLE_TTS_KEY; billed to the Cloud project / trial credit)."""
+    key = os.environ["GOOGLE_TTS_KEY"]; voice = spec.get("voice", "Achird")
+    text, style = spec["text"].replace("<short pause>", ""), spec.get("style", "")
+    errs = []
+    for model in spec.get("models", ["gemini-3.8-flash-tts", "gemini-2.5-pro-tts", "gemini-2.5-flash-tts"]):
+        for lang in ("bn-IN", "bn-BD"):
+            body = {"input": {"prompt": style, "text": text},
+                    "voice": {"languageCode": lang, "name": voice, "modelName": model},
+                    "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 24000}}
+            r = requests.post(f"https://texttospeech.googleapis.com/v1/text:synthesize?key={key}", json=body, timeout=300)
+            if r.status_code == 200:
+                open(f"{out}/full.wav", "wb").write(base64.b64decode(r.json()["audioContent"]))
+                print("ok via", model, lang); return
+            errs.append(f"{model}/{lang}: {r.status_code} {r.text[:200]}")
+    sys.exit("Gemini via Cloud TTS failed:\n" + "\n".join(errs))
+
+
 def google(spec, out):
     key = os.environ["GOOGLE_TTS_KEY"]; voice = spec.get("voice", "bn-IN-Chirp3-HD-Charon")
     for i, text in enumerate(spec["segments"]):
@@ -99,4 +117,4 @@ for f in sorted(glob.glob("jobs/*.json")):
     os.makedirs(out, exist_ok=True)
     spec = json.load(open(f, encoding="utf-8"))
     print("voicing", job, spec.get("provider"))
-    {"gemini": gemini, "google": google, "edge": edge}[spec.get("provider", "google")](spec, out)
+    {"gemini": gemini, "gemini-cloud": gemini_cloud, "google": google, "edge": edge}[spec.get("provider", "google")](spec, out)
