@@ -1,0 +1,15 @@
+{
+ "provider": "google",
+ "voice": "bn-IN-Chirp3-HD-Charon",
+ "rate": 1.0,
+ "segments": [
+  "ক্লাস ইলেভেনে Maths ছেড়ে দিলে কোন কোন দরজা বন্ধ হয়, জানেন?",
+  "এক, B.Tech: JEE Main দিতে Physics আর Maths বাধ্যতামূলক।",
+  "দুই, B.Arch: JEE Main Paper 2A-তে লাগে Physics, Chemistry, Maths।",
+  "তিন, ISI কলকাতার B.Stat: টুয়েলভে Maths আর English চাই।",
+  "কিন্তু Law-এর CLAT আর Design-এর UCEED পরীক্ষা যে কোনো stream থেকে দেওয়া যায়। যে কোনো board: WBCHSE, CBSE, ISC।",
+  "তবে আগ্রহ না থাকলে, শুধু যদি লাগে ভেবে Maths নেওয়াটাও ভুল হতে পারে। ইলেভেনের Maths বেশ খাটুনির।",
+  "আমি অয়ন, আরোহণ থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+  "ক্লাস টেনের কোনো অভিভাবককে পাঠিয়ে দিন।"
+ ]
+}
