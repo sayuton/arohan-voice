@@ -1,0 +1,40 @@
+name: AROHAN reels
+on:
+  push:
+    paths: ["episodes/**", "config/**"]
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+    inputs:
+      only: { description: "Episode numbers, e.g. 3,7 (blank = all missing)", required: false }
+      force: { description: "Re-render even if the video exists (yes/blank)", required: false }
+concurrency:
+  group: render
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy requests playwright
+          python -m playwright install --with-deps chromium
+          cd render && npm install --silent
+      - name: Voice and render
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ONLY: ${{ github.event.inputs.only }}
+          FORCE: ${{ github.event.inputs.force }}
+        run: |
+          git config user.name "arohan-reel-bot"
+          git config user.email "actions@users.noreply.github.com"
+          python pipeline.py
