@@ -17,6 +17,7 @@ jobs:
       - name: Synthesize
         env:
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python speak.py
       - name: Save audio to the repo
         run: |
