@@ -1,0 +1,9 @@
+{
+  "name": "arohan-render",
+  "private": true,
+  "dependencies": {
+    "three": "0.160.0",
+    "@fontsource/noto-sans-bengali": "5.3.1",
+    "@fontsource/poppins": "5.3.1"
+  }
+}
