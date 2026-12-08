@@ -14,9 +14,25 @@ concurrency:
 permissions:
   contents: write
 jobs:
-  render:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    outputs:
+      eps: ${{ steps.p.outputs.eps }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          if [ -n "${{ github.event.inputs.only }}" ]; then echo "eps=[${{ github.event.inputs.only }}]" >> $GITHUB_OUTPUT; else echo "eps=$(python3 pipeline.py --plan)" >> $GITHUB_OUTPUT; fi
+  render:
+    needs: plan
+    if: needs.plan.outputs.eps != '[0]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        ep: ${{ fromJson(needs.plan.outputs.eps) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,10 +45,10 @@ jobs:
           pip install -q numpy requests playwright
           python -m playwright install --with-deps chromium
           cd render && npm install --silent
-      - name: Voice and render
+      - name: Voice and render episode ${{ matrix.ep }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          ONLY: ${{ github.event.inputs.only }}
+          ONLY: ${{ matrix.ep }}
           FORCE: ${{ github.event.inputs.force }}
         run: |
           git config user.name "arohan-reel-bot"
