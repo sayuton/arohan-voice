@@ -1,0 +1,7 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sulafat",
+ "style": "Warm, caring, confident young woman career counsellor from Kolkata, West Bengal, speaking in natural conversational Kolkata Bengali (West Bengal accent, not Bangladeshi), like a kind elder sister (didi) talking with parents and students over tea. Gentle but lively, smile in the voice, natural rhythm and pauses, never sounding like reading. English course and exam names said the Indian way. Take a clear two-second pause wherever the text says long pause.",
+ "text": "এই সপ্তাহের কোন ভিডিওটা সবচেয়ে কাজে লাগল?\n<short pause>\nরুটিন, তিনটে রাস্তা, স্কুলকে পাঁচটা প্রশ্ন, না বাড়িতে কী বলবেন? রিপ্লাই করে জানান।\n<long pause>\nমাধ্যমিকের আগেই কি স্ট্রিম ঠিক করে ফেলা উচিত? অনেক অভিভাবকের মনে এই প্রশ্ন।\n<short pause>\nউত্তর হল, না, তাড়ার দরকার নেই। এখন মন থাকুক পরীক্ষায়।\n<short pause>\nতবে টুকটাক তথ্য জোগাড় চলুক। কোন স্কুলে কোন স্ট্রিম আছে, সন্তানের কোন বিষয় ভালো লাগে।\n<short pause>\nচূড়ান্ত সিদ্ধান্ত হোক ফল, আগ্রহ আর লক্ষ্য মিলিয়ে, পরিবারে একসঙ্গে বসে।\n<short pause>\nআমি মিতা, আরোহণ থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।\n<short pause>\nনিজের সন্তানের জন্য আলাদা করে কথা বলতে চাইলে, আমাদের DM করুন।\n<long pause>\nপরের সপ্তাহে কোন বিষয়ে জানতে চান?\n<short pause>\nরিপ্লাই করে লিখুন। কারও নাম বা ব্যক্তিগত তথ্য লিখবেন না।"
+}
