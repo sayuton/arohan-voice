@@ -1,0 +1,68 @@
+{
+ "n": 16,
+ "date": "2026-12-24",
+ "topic": "Hidden career: Optometry (B.Optom)",
+ "beats": [
+  {
+   "kind": "hook",
+   "sub": "চশমার পাওয়ার কে মাপেন, জানেন? শুধু চোখের ডাক্তার নন, এর জন্য আলাদা একটা পেশা আছে।",
+   "card": {
+    "title": "Optometry",
+    "body": "চোখের যত্নের আলাদা একটা পেশা",
+    "prop": "question"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "প্রথমত, কাজটা কী? একজন *Optometrist* চোখ পরীক্ষা করেন, চশমা আর contact lens ঠিক করে দেন।",
+   "card": {
+    "badge": "১",
+    "title": "কাজ",
+    "body": "চোখ পরীক্ষা · চশমা · contact lens"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "দ্বিতীয়ত, পড়াশোনা। *B.Optom* চার বছরের, তিন বছর পড়া আর এক বছর internship। XII-এ Physics, Chemistry আর Biology বা Maths লাগে।",
+   "card": {
+    "badge": "২",
+    "title": "B.Optom",
+    "body": "৪ বছর · XII: Physics, Chemistry + Biology বা Maths",
+    "prop": "book"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "তৃতীয়ত, পশ্চিমবঙ্গে *WBJEEB*-এর *JENPAS UG* দিয়ে এতে ভর্তি হওয়া যায়। Board যাই হোক, WBCHSE, CBSE বা ISC, তবে রাজ্যের domicile লাগবে।",
+   "card": {
+    "badge": "৩",
+    "title": "ভর্তি",
+    "body": "WBJEEB JENPAS(UG) · যে কোনো board",
+    "prop": "cap"
+   }
+  },
+  {
+   "kind": "tradeoff",
+   "sub": "আর একটা সত্যি কথা বলি। Optometrist কিন্তু চোখের সার্জন নন। অনেক চোখের রোগে রোগীকে *ophthalmologist*-এর কাছে পাঠাতে হয়।",
+   "card": {
+    "title": "একটা সত্যি কথা",
+    "body": "সার্জারি নয়, রোগ হলে চোখের ডাক্তারের কাছে রেফার",
+    "prop": "warn"
+   }
+  },
+  {
+   "kind": "close",
+   "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+   "card": {
+    "title": "AROHAN",
+    "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+   }
+  },
+  {
+   "kind": "cta",
+   "sub": "ভিডিওটা সেভ করে রাখুন, পরে কাজে লাগবে।"
+  }
+ ],
+ "question": "Optometry-র কথা আগে শুনেছিলেন?",
+ "caption": "চশমার পাওয়ার কে মাপেন? Optometrist। B.Optom চার বছরের (৩ বছর পড়া + ১ বছর internship), XII-এ Physics, Chemistry আর Biology বা Maths লাগে। পশ্চিমবঙ্গে WBJEEB-এর JENPAS(UG) দিয়ে ভর্তি হওয়া যায় (যে কোনো board, রাজ্যের domicile লাগবে)। Optometrist NCAHP Act 2021-এ স্বীকৃত allied health পেশা, তবে চোখের সার্জন নন।\n\nসূত্র: WBJEEB JENPAS(UG) পেজ ও Information Bulletin 2026, স্বাস্থ্য মন্ত্রকের Optometry Model Curriculum, NCAHP Act 2021-এর অফিসিয়াল পেজ।\n\nOptometry-র কথা আগে শুনেছিলেন?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #HiddenCareer #Optometry #JENPAS #AlliedHealth #ClassXII"
+}
