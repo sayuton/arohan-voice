@@ -1,0 +1,66 @@
+{
+ "n": 18,
+ "date": "2026-12-13",
+ "topic": "Official update: HS Semester IV 2027 routine (WBCHSE No. L/Secy/09/2026, 09/12/2026)",
+ "beats": [
+  {
+   "kind": "hook",
+   "sub": "HS Semester IV-এর রুটিন বেরিয়ে গেছে। পরীক্ষা শুরু *১৯ মার্চ ২০২৭*।",
+   "card": {
+    "title": "HS ২০২৭",
+    "body": "Semester IV রুটিন বেরিয়েছে",
+    "prop": "warn"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "প্রথমত, তারিখ। WBCHSE-র ৯ ডিসেম্বরের রুটিন বলছে, পরীক্ষা চলবে *১৯ মার্চ থেকে ১২ এপ্রিল* পর্যন্ত।",
+   "card": {
+    "badge": "১",
+    "title": "তারিখ",
+    "body": "১৯ মার্চ – ১২ এপ্রিল ২০২৭"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "দ্বিতীয়ত, সময়। সকাল *১০টা থেকে সোয়া ১২টা*। Visual Arts, Music আর vocational বিষয়ে সাড়ে ১১টা পর্যন্ত।",
+   "card": {
+    "badge": "২",
+    "title": "সময়",
+    "body": "১০:০০ – ১২:১৫ · কিছু বিষয়ে ১১:৩০",
+    "prop": "book"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "তৃতীয়ত, Physics ২৪ মার্চ, *Mathematics ২৯ মার্চ*, Chemistry ৯ এপ্রিল, Biological Science ১২ এপ্রিল। পুরো রুটিন caption-এ।",
+   "card": {
+    "badge": "৩",
+    "title": "রুটিন",
+    "body": "Physics ২৪/৩ · Maths ২৯/৩ · Chem ৯/৪ · Bio ১২/৪"
+   }
+  },
+  {
+   "kind": "tradeoff",
+   "sub": "তবে চিন্তা করবেন না, অনেক বিষয়ের মাঝে কয়েক দিনের ফাঁক আছে। আর একটা সত্যি কথা বলি, supplementary-র রুটিন আলাদা, আর দরকারে Council তারিখ বদলাতে পারে।",
+   "card": {
+    "title": "একটা সত্যি কথা",
+    "body": "Supplementary-র রুটিন আলাদা"
+   }
+  },
+  {
+   "kind": "close",
+   "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+   "card": {
+    "title": "AROHAN",
+    "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+   }
+  },
+  {
+   "kind": "cta",
+   "sub": "Class XII-এর কোনো বাবা-মাকে ভিডিওটা পাঠিয়ে দিন।"
+  }
+ ],
+ "question": "আপনার সন্তানের সবচেয়ে চিন্তার পেপার কোনটা?",
+ "caption": "HS Semester IV ২০২৭-এর রুটিন বেরিয়েছে: পরীক্ষা ১৯ মার্চ থেকে ১২ এপ্রিল ২০২৭। সময় সকাল ১০:০০ থেকে দুপুর ১২:১৫ (২ ঘণ্টা ১৫ মিনিট); Visual Arts, Music আর vocational বিষয়ে ১০:০০ থেকে ১১:৩০ (১ ঘণ্টা ৩০ মিনিট)।\n\nরুটিন:\n১৯ মার্চ (শুক্র): Bengali (A), English (A), Hindi (A), Nepali (A), Urdu, Santhali, Odia, Telugu, Punjabi\n২০ মার্চ (শনি): English (B), Bengali (B), Hindi (B), Nepali (B), Alternative English\n২৪ মার্চ (বুধ): Physics, Nutrition, Education, Accountancy\n২৫ মার্চ (বৃহস্পতি): সব vocational বিষয়\n২৯ মার্চ (সোম): Mathematics, Business Mathematics and Business Statistics, Basic Mathematics for Social Sciences, Agriculture, Journalism and Mass Communication, Sanskrit, Persian, Arabic\n৩০ মার্চ (মঙ্গল): Computer Science, Modern Computer Application, Environmental Studies, Environmental Science, Health & Physical Education, Music, Visual Arts\n৩১ মার্চ (বুধ): Statistics, Psychology, Commercial Law and Preliminaries of Auditing, History\n১ এপ্রিল (বৃহস্পতি): Cyber Security, Artificial Intelligence, Data Science, Sociology, Artificial Intelligence and Data Science, Fisheries and Aquaculture\n৮ এপ্রিল (বৃহস্পতি): Philosophy\n৯ এপ্রিল (শুক্র): Chemistry, Geography, Human Development and Resource Management, Business Studies\n১০ এপ্রিল (শনি): Economics, Anthropology, Science of Well Being, Applied Artificial Intelligence\n১২ এপ্রিল (সোম): Biological Science, Political Science, Costing and Taxation\n\nSemester III supplementary আর পুরনো syllabus (annual system)-এর রুটিন আলাদা বিজ্ঞপ্তিতে, একই দিনে বেরিয়েছে। দরকারে Council সময়সূচি বদলাতে পারে।\n\nসূত্র: WBCHSE, Routine of Semester IV of Higher Secondary Examination 2027, No. L/Secy/09/2026, তারিখ ০৯.১২.২০২৬ (wbchse.wb.gov.in → Notices)। যাচাই: ১২ ডিসেম্বর ২০২৬।\n\nআপনার সন্তানের সবচেয়ে চিন্তার পেপার কোনটা?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #WBCHSE #HS2027 #HSRoutine #Semester4 #WestBengal #ClassXII #BengaliParents"
+}
