@@ -1,0 +1,69 @@
+{
+ "n": 19,
+ "date": "2026-12-25",
+ "topic": "Hidden career: Medical laboratory science (B.M.L.S.) and other JENPAS(UG) allied health courses",
+ "beats": [
+  {
+   "kind": "hook",
+   "sub": "রক্ত পরীক্ষার রিপোর্টের পেছনে কারা কাজ করেন, ভেবেছেন? এর জন্য একটা আলাদা পেশা আছে।",
+   "card": {
+    "title": "ল্যাবের পেশা",
+    "body": "রিপোর্টের পেছনের মানুষ",
+    "prop": "question"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "প্রথমত, কোর্সটার নাম *B.M.L.S.*। পশ্চিমবঙ্গে এতে ভর্তি হয় WBJEEB-এর *JENPAS UG* পরীক্ষা দিয়ে।",
+   "card": {
+    "badge": "১",
+    "title": "B.M.L.S.",
+    "body": "ভর্তি: WBJEEB JENPAS(UG)",
+    "prop": "book"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "দ্বিতীয়ত, কারা পারবে? Board যাই হোক, WBCHSE, CBSE বা ISC, XII-এ Physics, Chemistry আর Biology পাস করতে হবে। বয়স অন্তত ১৭, আর রাজ্যের domicile লাগবে।",
+   "card": {
+    "badge": "২",
+    "title": "যোগ্যতা",
+    "body": "XII: Physics, Chemistry, Biology · বয়স ১৭+",
+    "prop": "cap"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "তৃতীয়ত, একই পরীক্ষায় আরও কোর্স আছে। যেমন *Operation Theatre Technology*, আর *Radiology and Imaging*।",
+   "card": {
+    "badge": "৩",
+    "title": "আরও কোর্স",
+    "body": "OT Technology · Radiology & Imaging",
+    "prop": "star"
+   }
+  },
+  {
+   "kind": "tradeoff",
+   "sub": "আর একটা সত্যি কথা বলি। এই কোর্সে Biology ছাড়া চলবে না। শুধু Physics, Chemistry আর Maths থাকলে যোগ্য নয়।",
+   "card": {
+    "title": "একটা সত্যি কথা",
+    "body": "Biology বাধ্যতামূলক",
+    "prop": "warn"
+   }
+  },
+  {
+   "kind": "close",
+   "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+   "card": {
+    "title": "AROHAN",
+    "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+   }
+  },
+  {
+   "kind": "cta",
+   "sub": "যাঁর সন্তান Biology নিয়ে পড়ছে, তাঁকে ভিডিওটা পাঠিয়ে দিন।"
+  }
+ ],
+ "question": "আপনার সন্তান কি Biology নিয়ে পড়ছে?",
+ "caption": "রক্ত পরীক্ষার রিপোর্টের পেছনে কারা কাজ করেন? Medical Laboratory Science-এর পেশাদাররা। পশ্চিমবঙ্গে B.M.L.S.-এ ভর্তি হয় WBJEEB-এর JENPAS(UG) দিয়ে। যোগ্যতা: যে কোনো স্বীকৃত board থেকে XII-এ Physics, Chemistry আর Biology পাস, বয়স অন্তত ১৭ (৩১.১২.২০২৬-এ, ২০২৬-এর বুলেটিন অনুযায়ী), রাজ্যের domicile। একই পরীক্ষায় Operation Theatre Technology, Radiology and Imaging-এর মতো আরও কোর্স আছে। Biology ছাড়া এই কোর্সে যোগ্য নয়।\n\nসূত্র: WBJEEB-এর JENPAS(UG) পেজ ও JENPAS(UG)-2026 Information Bulletin (wbjeeb.nic.in)।\n\nআপনার সন্তান কি Biology নিয়ে পড়ছে?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #HiddenCareer #JENPAS #AlliedHealth #MedicalLabScience #ClassXII"
+}
