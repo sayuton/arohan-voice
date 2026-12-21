@@ -1,0 +1,67 @@
+{
+ "n": 21,
+ "date": "2026-12-27",
+ "topic": "Hidden career: Company Secretary (CS) through ICSI's CSEET",
+ "question": "Company Secretary পেশার কথা আগে শুনেছিলেন?",
+ "beats": [
+  {
+   "kind": "hook",
+   "sub": "Commerce মানেই কি শুধু CA? *Company Secretary*-র নাম শুনেছেন?",
+   "card": {
+    "title": "Company Secretary",
+    "body": "CA ছাড়াও একটা রাস্তা",
+    "prop": "question"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "প্রথমত, Company Secretary দেখেন কোম্পানি আইন মেনে চলছে কি না, আর সেটা Board-কে জানান। পড়ায় *ICSI*।",
+   "card": {
+    "badge": "১",
+    "title": "কাজটা কী",
+    "body": "আইন মানা হচ্ছে কি না, Board-কে জানানো"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "দ্বিতীয়ত, যে কোনো stream, যে কোনো board, Class XII পাশ করলে বা পরীক্ষা দিলেই *CSEET* দেওয়া যায়। Graduate হলে সরাসরি CS Executive।",
+   "card": {
+    "badge": "২",
+    "title": "CSEET",
+    "body": "XII পাশ বা পরীক্ষার্থী · যে কোনো stream"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "তৃতীয়ত, CSEET হয় বছরে তিনবার, ফেব্রুয়ারি, জুন আর অক্টোবরে। তারপর দুটো ধাপ, *CS Executive* আর *CS Professional*।",
+   "card": {
+    "badge": "৩",
+    "title": "তিনটে ধাপ",
+    "body": "CSEET → Executive → Professional",
+    "prop": "book"
+   }
+  },
+  {
+   "kind": "tradeoff",
+   "sub": "আর একটা সত্যি কথা বলি, রাস্তাটা লম্বা। CSEET-এই প্রতিটা paper-এ ৪০ আর মোট ৫০ শতাংশ লাগে, একবারে। নম্বর জমিয়ে রাখা যায় না।",
+   "card": {
+    "title": "একটা সত্যি কথা",
+    "body": "প্রতি paper ৪০% · মোট ৫০%",
+    "prop": "warn"
+   }
+  },
+  {
+   "kind": "close",
+   "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+   "card": {
+    "title": "AROHAN",
+    "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+   }
+  },
+  {
+   "kind": "cta",
+   "sub": "নিজের সন্তানের জন্য আলাদা করে কথা বলতে চাইলে, bio-তে AROHAN-এর ফর্মটা ভরে দিন।"
+  }
+ ],
+ "caption": "Commerce মানেই কি শুধু CA? Company Secretary (CS) কোম্পানি আইন মেনে চলছে কি না দেখেন আর Board-কে জানান। পড়ায় ICSI। Class XII পাশ বা পরীক্ষার্থী, যে কোনো stream, যে কোনো board: প্রথম ধাপ CSEET (বছরে তিনবার: ফেব্রুয়ারি, জুন, অক্টোবর)। Graduate হলে CSEET লাগে না, সরাসরি CS Executive। তারপর CS Professional। CSEET পাশ করতে প্রতি paper-এ ৪০% আর মোট ৫০%, এক বারে।\n\nসূত্র: ICSI, 'Restructuring of CSEET (Effective from June 2026 Session)', ১৪.১১.২০২৫ ও CSEET FAQ (icsi.edu); Companies Act 2013, Section 205 (icsi.edu-তে উদ্ধৃত)।\n\nCompany Secretary পেশার কথা আগে শুনেছিলেন?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #CompanySecretary #CSEET #ICSI #HiddenCareer #Commerce"
+}
