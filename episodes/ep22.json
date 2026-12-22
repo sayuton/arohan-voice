@@ -1,0 +1,68 @@
+{
+ "n": 22,
+ "date": "2026-12-28",
+ "topic": "Hidden career: Cost and Management Accountant (CMA) through ICMAI",
+ "question": "Cost and Management Accountant-এর কথা আগে শুনেছিলেন?",
+ "beats": [
+  {
+   "kind": "hook",
+   "sub": "CA আর CS ছাড়াও Commerce-এর আরেকটা পেশা আছে, জানেন? নাম *CMA*।",
+   "card": {
+    "title": "CMA",
+    "body": "Commerce-এর আরেকটা রাস্তা",
+    "prop": "question"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "প্রথমত, *Cost and Management Accountant* কোম্পানির খরচ আর কাজের দক্ষতা মেপে সিদ্ধান্ত নিতে সাহায্য করেন। কোম্পানির Cost Auditor-ও হন এঁরা।",
+   "card": {
+    "badge": "১",
+    "title": "কাজটা কী",
+    "body": "খরচ মাপা · সিদ্ধান্তে সাহায্য",
+    "prop": "coin"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "দ্বিতীয়ত, পড়ায় *ICMAI*, ১৯৫৯ সালে সংসদের আইনে তৈরি প্রতিষ্ঠান, কলকাতাতেও যার অফিস আছে।",
+   "card": {
+    "badge": "২",
+    "title": "ICMAI",
+    "body": "সংসদের আইনে তৈরি, ১৯৫৯"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "তৃতীয়ত, ধাপ তিনটে: *Foundation*, *Intermediate*, *Final*। Class XII-এর পর Foundation, যে কোনো board থেকে। Graduate হলে সরাসরি Intermediate।",
+   "card": {
+    "badge": "৩",
+    "title": "তিনটে ধাপ",
+    "body": "Foundation → Intermediate → Final",
+    "prop": "book"
+   }
+  },
+  {
+   "kind": "tradeoff",
+   "sub": "আর একটা সত্যি কথা বলি, রাস্তাটা লম্বা। তিনটে ধাপ, সঙ্গে practical training। ধৈর্য লাগবে।",
+   "card": {
+    "title": "একটা সত্যি কথা",
+    "body": "লম্বা রাস্তা · ধৈর্য লাগে",
+    "prop": "warn"
+   }
+  },
+  {
+   "kind": "close",
+   "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+   "card": {
+    "title": "AROHAN",
+    "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+   }
+  },
+  {
+   "kind": "cta",
+   "sub": "Commerce পড়া কোনো ছাত্রছাত্রীর বাবা-মাকে ভিডিওটা পাঠিয়ে দিন।"
+  }
+ ],
+ "caption": "Commerce পড়ে CA, CS ছাড়াও আরেকটা পেশাদার রাস্তা: CMA (Cost and Management Accountant)। কোম্পানির খরচ আর কাজের দক্ষতা মেপে সিদ্ধান্তে সাহায্য করেন; কোম্পানির Cost Auditor-ও হন। পড়ায় ICMAI (The Institute of Cost Accountants of India), ১৯৫৯ সালে সংসদের আইনে তৈরি। ধাপ: Foundation → Intermediate → Final। Class XII-এর পর Foundation (৪টে পেপার), যে কোনো board; Graduate হলে সরাসরি Intermediate। পরীক্ষা June আর December term-এ। সঙ্গে practical training।\n\nসূত্র: icmai.in (Course Eligibility; CMA Syllabus 2022; December 2026 Foundation time table; June 2026 term notice G/128/01/2026; Practitioners' Kit)। যাচাই ২৩ ডিসেম্বর ২০২৬। নিয়ম বদলাতে পারে, ভর্তির আগে icmai.in দেখে নিন।\n\nCost and Management Accountant-এর কথা আগে শুনেছিলেন?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #CMA #ICMAI #CostAccountant #HiddenCareer #Commerce"
+}
