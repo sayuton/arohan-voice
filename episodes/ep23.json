@@ -1,0 +1,66 @@
+{
+ "n": 23,
+ "date": "2026-12-24",
+ "topic": "Official update: Madhyamik 2027 enrollment special window with late fee (WBBSE DS(C)/179/26, 21.12.2026)",
+ "question": "আপনার সন্তানের স্কুলে enrollment-এর খোঁজ নিয়েছেন?",
+ "beats": [
+  {
+   "kind": "hook",
+   "sub": "আপনার সন্তানের মাধ্যমিক ২০২৭-এর *enrollment* কি বাকি থেকে গেছে? তাহলে এটা শুনে নিন।",
+   "card": {
+    "title": "মাধ্যমিক ২০২৭",
+    "body": "Enrollment-এর বিশেষ সুযোগ",
+    "prop": "warn"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "প্রথমত, WBBSE ২১ ডিসেম্বরের বিজ্ঞপ্তিতে আরেকবার portal খুলেছে, *২২ ডিসেম্বর থেকে ৩১ ডিসেম্বর* বিকেল ৪টে পর্যন্ত।",
+   "card": {
+    "badge": "১",
+    "title": "কবে",
+    "body": "২২ – ৩১ ডিসেম্বর, বিকেল ৪টে"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "দ্বিতীয়ত, এই সুযোগ তাদের জন্য, যাদের enrollment স্কুল থেকে হয়নি, বা enrollment হলেও fee জমা পড়েনি। Registered, continuing আর compartmental, সবাই।",
+   "card": {
+    "badge": "২",
+    "title": "কারা পাবে",
+    "body": "Enrollment বা fee বাকি"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "তৃতীয়ত, কাজটা করবে স্কুল, আর এবার *late fee* লাগবে।",
+   "card": {
+    "badge": "৩",
+    "title": "কীভাবে",
+    "body": "স্কুলের মাধ্যমে · late fee",
+    "prop": "coin"
+   }
+  },
+  {
+   "kind": "tradeoff",
+   "sub": "তবে চিন্তা করবেন না, আজই স্কুলে জিজ্ঞেস করে নিন নাম উঠেছে কি না। সময় কম, শেষ দিনের অপেক্ষা করবেন না।",
+   "card": {
+    "title": "একটা সত্যি কথা",
+    "body": "আজই স্কুলে খোঁজ নিন"
+   }
+  },
+  {
+   "kind": "close",
+   "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+   "card": {
+    "title": "AROHAN",
+    "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+   }
+  },
+  {
+   "kind": "cta",
+   "sub": "Class X-এর কোনো বাবা-মাকে ভিডিওটা পাঠিয়ে দিন।"
+  }
+ ],
+ "caption": "মাধ্যমিক ২০২৭-এর enrollment বাকি? WBBSE বিশেষ সুযোগ দিয়েছে। Enrollment portal খোলা ২২ ডিসেম্বর ২০২৬, সকাল ১১টা থেকে ৩১ ডিসেম্বর ২০২৬, বিকেল ৪টে পর্যন্ত।\n\nকারা: registered, continuing বা compartmental ছাত্রছাত্রী, যাদের enrollment স্কুলের মাধ্যমে শেষ হয়নি; আর যাদের enrollment হয়েছে কিন্তু fee জমা হয়নি। এই সময়ে late fee (নিয়ম অনুযায়ী) লাগবে। Enrollment করবে স্কুল, তাই আজই স্কুলে খোঁজ নিন।\n\nসূত্র: WBBSE বিজ্ঞপ্তি নং DS(C)/179/26, তারিখ ২১.১২.২০২৬, 'Online Enrollment for Madhyamik Pariksha (SE), 2027 with late fine' (wbbse.wb.gov.in)। যাচাই: ২৩ ডিসেম্বর ২০২৬।\n\nআপনার সন্তানের স্কুলে enrollment-এর খোঁজ নিয়েছেন?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #Madhyamik2027 #WBBSE #MadhyamikEnrollment #WestBengal #ClassX #BengaliParents"
+}
