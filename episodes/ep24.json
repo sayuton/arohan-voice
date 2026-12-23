@@ -1,0 +1,67 @@
+{
+ "n": 24,
+ "date": "2026-12-29",
+ "topic": "Stream help: Arts with Maths under WBCHSE subject Sets (bank #33)",
+ "question": "আপনার সন্তান কোন Set নেওয়ার কথা ভাবছে?",
+ "beats": [
+  {
+   "kind": "hook",
+   "sub": "Arts ভালো লাগে, আবার Maths-ও ছাড়তে চায় না? তাহলে WBCHSE-র এই নিয়মটা শুনে নিন।",
+   "card": {
+    "title": "Arts + Maths?",
+    "body": "WBCHSE-র নিয়ম",
+    "prop": "question"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "প্রথমত, Higher Secondary-তে সব elective বাছতে হয় তিনটে *Set*-এর যে কোনো একটা থেকে।",
+   "card": {
+    "badge": "১",
+    "title": "তিনটে Set",
+    "body": "একটা Set থেকেই সব elective",
+    "prop": "book"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "দ্বিতীয়ত, *Set I*-এ পুরো Mathematics-এর সঙ্গে Economics, Geography, Statistics বা Psychology নেওয়া যায়, Physics না নিয়েও।",
+   "card": {
+    "badge": "২",
+    "title": "Set I",
+    "body": "Mathematics + Economics, Geography"
+   }
+  },
+  {
+   "kind": "point",
+   "sub": "তৃতীয়ত, History আর Political Science আছে *Set III*-এ। সেখানে পুরো Mathematics নেই, আছে *Basic Mathematics for Social Sciences*।",
+   "card": {
+    "badge": "৩",
+    "title": "Set III",
+    "body": "Basic Mathematics for Social Sciences"
+   }
+  },
+  {
+   "kind": "tradeoff",
+   "sub": "আর একটা সত্যি কথা বলি, Physics না থাকলে JEE Main দিয়ে B.Tech হবে না। আর ভর্তির আগে স্কুলে জেনে নিন, কোন subject পড়ানো হয়।",
+   "card": {
+    "title": "একটা সত্যি কথা",
+    "body": "Physics ছাড়া B.Tech নয়",
+    "prop": "warn"
+   }
+  },
+  {
+   "kind": "close",
+   "sub": "আমি অয়ন, AROHAN থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।",
+   "card": {
+    "title": "AROHAN",
+    "body": "প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা"
+   }
+  },
+  {
+   "kind": "cta",
+   "sub": "Class X-এর কোনো বাবা-মাকে ভিডিওটা পাঠিয়ে দিন।"
+  }
+ ],
+ "caption": "Arts-এর বিষয় ভালো লাগে, আবার Maths-ও রাখতে চায়? WBCHSE-তে Class XI-এ subject বাছতে হয় তিনটে Set-এর যে কোনো একটা থেকে। Set I-এ পুরো Mathematics-এর সঙ্গে Economics, Geography, Statistics বা Psychology নেওয়া যায়, Physics ছাড়াই। History আর Political Science-এর Set III-তে পুরো Mathematics নেই, আছে Basic Mathematics for Social Sciences। Physics না থাকলে JEE Main দিয়ে B.Tech হয় না। কোন subject পড়ানো হয়, স্কুলভেদে আলাদা হতে পারে; ভর্তির আগে স্কুলে জেনে নিন।\n\nসূত্র: WBCHSE, 'Subject Combination offered by the Council' (wbchse.wb.gov.in/subjects)। যাচাই ২৩ ডিসেম্বর ২০২৬। নিয়ম বদলাতে পারে, ভর্তির আগে wbchse.wb.gov.in দেখে নিন।\n\nআপনার সন্তান কোন Set নেওয়ার কথা ভাবছে?\n\nAyan (অয়ন) AROHAN-এর অ্যানিমেটেড গাইড, কণ্ঠ AI-তৈরি; সব তথ্য AROHAN যাচাই করে।\n\n#রোজকারদিশা #AROHAN #CareerGuidance #WestBengal #WBCHSE #ClassXI #StreamSelection #ArtsWithMaths #Madhyamik2027"
+}
