@@ -1,0 +1,7 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sulafat",
+ "style": "Warm, caring, confident young woman career counsellor from Kolkata, West Bengal, speaking in natural conversational Kolkata Bengali (West Bengal accent, not Bangladeshi), like a kind elder sister (didi) talking with parents and students over tea. Gentle but lively, smile in the voice, natural rhythm and pauses, never sounding like reading. English course and exam names said the Indian way. Take a clear two-second pause wherever the text says long pause.",
+ "text": "সন্তানের সঙ্গে স্ট্রিম নিয়ে কথা উঠলেই তর্ক? এই তিনটে প্রশ্ন দিয়ে শুরু করুন।\n<short pause>\nএক, কোন ক্লাসে সময় তাড়াতাড়ি কেটে যায়?\n<short pause>\nদুই, কোন কাজে ক্লান্তি লাগে না? আঁকা, হিসেব, যন্ত্র, না মানুষের সঙ্গে কথা?\n<short pause>\nতিন, কোনটা নিয়ে ভয় করছে? শুধু শুনুন, তখনই উত্তর দেবেন না।\n<short pause>\nপ্রশ্ন করুন, রায় দেবেন না। মাধ্যমিকের আগে এখন শুধু কথা। সিদ্ধান্ত পরীক্ষার পরে, সবাই মিলে।\n<short pause>\nআমি মিতা, আরোহণ থেকে। প্রতিটি পরবর্তী পদক্ষেপে স্পষ্ট দিশা।\n<short pause>\nকোন প্রশ্নটা আগে করবেন? কমেন্টে এক, দুই বা তিন লিখুন।\n"
+}

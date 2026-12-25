@@ -1,0 +1,7 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sulafat",
+ "style": "Warm, caring, confident young woman career counsellor from Kolkata, West Bengal, speaking in natural conversational Kolkata Bengali (West Bengal accent, not Bangladeshi), like a kind elder sister (didi) talking with parents and students over tea. Gentle but lively, smile in the voice, natural rhythm and pauses, never sounding like reading. English course and exam names said the Indian way. Take a clear two-second pause wherever the text says long pause.",
+ "text": "শুভ নববর্ষ! মাধ্যমিকের প্রস্তুতি কেমন চলছে? ভালো, মোটামুটি, না একটু চিন্তায়?\n<short pause>\nপোলে জানাও। আজ রাতে দুই মাসের সহজ প্ল্যান।\n"
+}
